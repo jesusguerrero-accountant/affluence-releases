@@ -2,6 +2,49 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.2.9 · 28 de noviembre de 2026
+
+### Nuevo
+- **CFDI de Retenciones e Información de Pagos:** se descargan como un tipo más (emitidas y
+  recibidas, con un solo botón), entran a la base, se consultan en CFDI con sus propias columnas
+  y tienen su consulta de vigencia ante el SAT.
+- **PDF de retenciones:** "Abrir PDF" genera la constancia en un instante, con todos los datos del
+  XML: dividendos, intereses, enajenación de acciones, pagos a extranjeros y plataformas
+  tecnológicas, con las descripciones de los catálogos oficiales del SAT.
+- **PDF oficial del SAT de tus retenciones recibidas:** Affluence lo pide y lo recupera solo, en
+  segundo plano. Si el SAT no tiene representación impresa (retenciones de la versión 1.0), la
+  app te lo dice y te ofrece el PDF de Affluence.
+- **Grupos de clientes:** arma grupos y úsalos en el selector, en la búsqueda, en la Revisión y
+  en las Rutinas (antes Automatizaciones).
+- **Reportes con retenciones:** las retenciones de plataformas son una hoja más del reporte
+  normal, con su resumen mensual.
+- **Insignia Lista 69-B** en cada renglón de la búsqueda, según la otra parte.
+
+### Mejoras
+- **Abre más rápido:** el servicio arranca al mismo tiempo que la ventana y tus datos aparecen
+  en menos de un segundo.
+- **Pantalla de CFDI más completa:** muestra las dos partes, el IVA, el método de pago, la moneda
+  y los hallazgos, y el pie suma el IVA exacto de todo lo filtrado.
+- **Se adapta a ventanas chicas:** menú lateral plegable, columnas por prioridad y tablas
+  completas desde 1280 x 720.
+- **Configuración en cinco pestañas** y la pantalla de Inicio más sencilla.
+- **Descargas más claras:** desglose por cliente en Descargar y renglón que se abre en el
+  Historial.
+- **Letras más nítidas en Windows.**
+- **Aspecto más pulido:** esquinas más suaves, tarjetas con relieve que se elevan al pasar el ratón, sombras con el color de la marca, todos los botones responden al clic y más tablas muestran su silueta mientras cargan.
+- **Catálogos del SAT de Retenciones 2.0** se actualizan solos, como los demás.
+
+### Correcciones
+- Si el SAT rechaza pedir un PDF, la app espera cada vez más antes de volver a intentarlo, en
+  lugar de insistir cada 10 minutos.
+- Un paquete del SAT que aún no está listo ya no frena a los demás.
+- Exportar con un cliente sin CFDI en el filtro termina con aviso, no con error.
+
+### Aviso de la beta
+- La beta gratuita termina el **15 de enero de 2027**. Después, la app sigue abriendo en modo
+  consulta: puedes ver y exportar todo lo que ya tienes. Los planes Fundador se anuncian en la
+  página de Affluence.
+
 ## 0.2.8 · 18 de noviembre de 2026
 
 ### Nuevo
