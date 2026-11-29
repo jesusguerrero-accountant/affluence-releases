@@ -8,12 +8,9 @@ Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 - **CFDI de Retenciones e Información de Pagos:** se descargan como un tipo más (emitidas y
   recibidas, con un solo botón), entran a la base, se consultan en CFDI con sus propias columnas
   y tienen su consulta de vigencia ante el SAT.
-- **PDF de retenciones:** "Abrir PDF" genera la constancia en un instante, con todos los datos del
-  XML: dividendos, intereses, enajenación de acciones, pagos a extranjeros y plataformas
+- **PDF de retenciones:** "Abrir PDF" genera, para toda retención (recibidas y emitidas), la
+  constancia en un instante, con todos los datos del XML: dividendos, intereses, enajenación de acciones, pagos a extranjeros y plataformas
   tecnológicas, con las descripciones de los catálogos oficiales del SAT.
-- **PDF oficial del SAT de tus retenciones recibidas:** Affluence lo pide y lo recupera solo, en
-  segundo plano. Si el SAT no tiene representación impresa (retenciones de la versión 1.0), la
-  app te lo dice y te ofrece el PDF de Affluence.
 - **Grupos de clientes:** arma grupos y úsalos en el selector, en la búsqueda, en la Revisión y
   en las Rutinas (antes Automatizaciones).
 - **Reportes con retenciones:** las retenciones de plataformas son una hoja más del reporte
@@ -35,9 +32,6 @@ Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 - **Catálogos del SAT de Retenciones 2.0** se actualizan solos, como los demás.
 
 ### Correcciones
-- Si el SAT rechaza pedir un PDF, la app espera cada vez más antes de volver a intentarlo, en
-  lugar de insistir cada 10 minutos.
-- Un paquete del SAT que aún no está listo ya no frena a los demás.
 - Exportar con un cliente sin CFDI en el filtro termina con aviso, no con error.
 
 ### Aviso de la beta
