@@ -32,6 +32,7 @@ Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 - **Catálogos del SAT de Retenciones 2.0** se actualizan solos, como los demás.
 
 ### Correcciones
+- La ventana se vuelve a dibujar sola al regresar del reposo o al encender el monitor; ya no se queda en blanco.
 - Exportar con un cliente sin CFDI en el filtro termina con aviso, no con error.
 
 ### Aviso de la beta
