@@ -2,6 +2,22 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.2.10 · 29 de noviembre de 2026
+
+### Correcciones
+- **La ficha del cliente ya no se corta a la derecha.** Los datos, la vigencia de la e.firma y los botones caben
+  completos en su panel. Si un dato es largo, baja a un segundo renglón.
+- **Ningún panel, tarjeta ni tabla se sale de su espacio**, desde una ventana de 1280 x 720 hasta pantallas
+  de 2560 x 1440. Se revisaron todas las pantallas con nombres, razones sociales y cifras largas.
+- **Certificados:** el renglón ya no es más ancho que la tabla y los nombres se ven completos.
+- **Inicio:** el panel de la derecha conserva su margen en ventanas chicas.
+- **Revisión:** las fechas con hora se ven completas en la columna Detectado.
+- **Rutinas:** la lista de clientes de una rutina baja de renglón en vez de perder el "y 11 más".
+
+### Por dentro
+- Todos los anchos de paneles, fichas, formularios y columnas salen del sistema de diseño. Una revisión
+  automática rechaza medidas sueltas y cualquier contenido que se salga de su panel.
+
 ## 0.2.9 · 28 de noviembre de 2026
 
 ### Nuevo
