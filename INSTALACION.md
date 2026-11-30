@@ -9,8 +9,8 @@
 
 ## 1. Descargar
 
-Entra a [la versión más reciente](https://github.com/jesusguerrero-accountant/affluence-releases/releases/latest)
-y descarga `Affluence-Setup-X.Y.Z.exe`.
+Entra a [affluence-web.pages.dev/desktop](https://affluence-web.pages.dev/desktop) y toca **Descargar para Windows**.
+El instalador `Affluence-Setup-X.Y.Z.exe` se baja directo. Si el navegador pregunta, elige **Conservar**.
 
 ## 2. El aviso azul de Windows
 
