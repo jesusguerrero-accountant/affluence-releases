@@ -2,6 +2,14 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.2.11 · 30 de noviembre de 2026
+
+### Correcciones
+- **Iconos completos:** el signo de interrogación de Ayuda y el signo de admiración de los avisos ya muestran su punto.
+- **CFDI con todos los clientes:** la tabla cabe completa en la ventana, sin desplazarse a la derecha. Los nombres del emisor y del receptor se leen enteros y, si son muy largos, terminan en "…". Cuando la ventana es chica, el RFC del emisor y del receptor se consulta en el detalle del CFDI.
+- **Configuración, Usuarios:** la columna "Último acceso" se ve completa y los interruptores de permisos conservan su margen.
+- **Descargas, Historial:** la flecha para abrir el desglose de una descarga es más clara y queda alineada con la fecha.
+
 ## 0.2.10 · 29 de noviembre de 2026
 
 ### Correcciones
