@@ -2,6 +2,29 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.2.12 · 7 de diciembre de 2026
+
+### Nuevo
+- **Tablero del cliente en Inicio:** elige un cliente y un mes o un año, y ve lo emitido, lo recibido, el IVA estimado y lo que queda por cobrar y por pagar, con su gráfica. Affluence recuerda el último cliente que elegiste. Al pulsar Por cobrar o Por pagar se abre la lista de facturas pendientes.
+- **IVA estimado por flujo:** las facturas PUE cuentan en su mes. De las PPD solo cuenta lo que traen sus complementos de pago, en el mes de cada pago, aunque sean abonos parciales. Los CFDI cancelados no cuentan.
+
+### Mejoras
+- **Búsqueda:** encuentra con o sin acentos ("papeleria" encuentra "PAPELERÍA") y también busca en la descripción de los conceptos y en la clave de producto o servicio. Responde más rápido y ocupa menos espacio. La primera vez que abras esta versión, el índice se arma de nuevo solo.
+- **DIOT:** avisa cuando incluye CFDI que nunca se consultaron en el SAT o que el SAT no encontró.
+- **Descargas:** si la e.firma del cliente está vencida y tiene CIEC, la descarga usa la CIEC. La descarga masiva ocupa menos memoria.
+
+### Correcciones
+- **DIOT sin cancelados:** ya no suma facturas PUE canceladas, complementos de pago cancelados ni pagos a facturas canceladas. "En proceso de cancelación" sigue contando como vigente.
+- **"No consultado":** un CFDI que nunca se consultó en el SAT ya no aparece como Vigente en los reportes.
+- **Ficha del cliente:** muestra la e.firma vencida.
+- **Descargas:** ya no se quedan girando cuando el SAT deja de responder.
+- **Importar:** acepta ZIP con carpetas adentro.
+
+### Seguridad
+- La contraseña CIEC y el permiso de acceso del SAT se borran de la memoria al terminar y nunca se escriben en los registros.
+- Los catálogos del SAT y la lista 69-B que se descargan se revisan antes de usarse. Si llegan incompletos, se conserva la versión anterior.
+- Se actualizó la librería que lee archivos de Excel por un aviso de seguridad.
+
 ## 0.2.11 · 30 de noviembre de 2026
 
 ### Correcciones
