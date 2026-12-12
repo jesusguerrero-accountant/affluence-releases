@@ -2,6 +2,46 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.2.13 · 12 de diciembre de 2026
+
+### Nuevo
+- **Listado 69 del SAT:** además de la lista 69-B, Affluence descarga las seis listas del artículo 69 (CSD sin efectos, no localizados, sentencias, firmes, exigibles y cancelados). Los reportes y la revisión marcan al emisor o receptor que aparezca en alguna, con la fecha de publicación.
+- **Comercio Exterior 1.1:** los CFDI con este complemento se leen completos.
+- **PDF en escala de grises:** en Configuración > General, un interruptor deja barras y encabezados en gris para imprimir en blanco y negro, con tinta o láser. Aplica a los PDF que se generen desde ese momento.
+
+### Mejoras
+- **PDF con los colores de Affluence:** barras en verde azulado y encabezados de tabla en verde agua.
+- **PDF más claro y compacto:** encabezados de conceptos centrados, impuestos de cada concepto sin encimarse y los conceptos ya no se parten entre dos hojas (salvo uno tan largo que no cabe en una).
+- **Factura global:** el PDF muestra la Información Global (periodicidad, meses y año).
+- **Textos largos en el PDF:** un RFC, folio, nombre o descripción sin espacios se parte dentro de su casilla en lugar de encimarse o salirse de la hoja. Los encabezados de todas las tablas van centrados y los conceptos llevan un poco más de aire entre sí. Los datos del emisor y del receptor y la cantidad con su unidad tienen más espacio entre renglones.
+- **Acentos rotos en el PDF:** los nombres y descripciones que el sistema del emisor guardó con acentos o comillas mal codificados se imprimen bien.
+- **Búsqueda más rápida:** con 300 mil CFDI, la primera página sale en 1.9 segundos (antes 3.8) y las siguientes páginas al instante.
+- **Excel más rápido:** en computadoras de 4 núcleos o más, el reporte se arma hasta 12 % más rápido.
+- **CFDI que antes no se podían leer:** un complemento de versión que Affluence no conoce, un monto con más de 6 decimales o un concepto 4.0 sin ObjetoImp ya no dejan fuera el CFDI. Se lee y se anota un aviso. También se leen los CFDI con Carta Porte 3.0.
+- **IVA sin tasa:** en todos los reportes va en su propia columna y con aviso.
+
+### Correcciones
+- **Lista 69-B:** se descarga de la nueva dirección del SAT en Datos abiertos. La anterior dejó de actualizarse en diciembre de 2025.
+- **Reparto proporcional de montos:** el IVA reconstruido de un abono de Pagos 1.0 sin desglose de impuestos y el reparto de una nota de crédito entre varias facturas salían con cifras equivocadas desde la 0.2.11. Ya salen bien. Si generaste reportes con esos casos en la 0.2.11 o la 0.2.12, vuelve a generarlos.
+- **Constancia de situación fiscal:** la descarga vuelve a funcionar.
+- **PDF de los CFDI:** la tabla de impuestos de cada concepto ya no se encima con el texto del concepto ni con el siguiente.
+- **Reportes con un REP de montos imposibles:** el reporte ya no se detiene; ese abono sale solo con su total y un aviso.
+- **Avisos de los reportes:** el conteo de CFDI con IVA sin tasa ya no incluye los cancelados.
+- **Conciliación con moneda extranjera:** una factura PUE ya pagada mostraba en "Saldo MXN" su total. Ahora muestra cero, igual que su saldo y su estatus.
+- **Catálogos del SAT "Atrasado":** cuando el SAT no cambiaba un catálogo, Inicio lo marcaba atrasado aunque Affluence lo revisara cada día. Ahora cada revisión cuenta.
+- **Conciliación:** "Método de pago" muestra la descripción del catálogo ("PUE - Pago en una sola exhibición"), como la hoja GENERAL.
+
+### Seguridad
+- Las contraseñas de Affluence se guardan con un cifrado más resistente. Se actualiza solo la próxima vez que cada usuario inicia sesión.
+- El inicio de sesión ya no revela qué usuarios existen.
+- Al cambiar o quitar la CIEC de un cliente, la anterior se borra y su espacio en la base y en su diario se llena de ceros.
+- Muchos intentos de inicio de sesión al mismo tiempo ya no pueden acaparar la memoria de la computadora.
+- Ver las contraseñas guardadas en la bóveda solo lo puede hacer un administrador.
+- Las actualizaciones se revisan contra una firma con fecha y número de publicación, y se instala una copia verificada del instalador.
+- Si el reloj de la computadora está atrasado, las actualizaciones siguen llegando.
+- La e.firma y la llave de la bóveda se borran de la memoria en cuanto dejan de usarse.
+- Affluence solo se conecta a las direcciones oficiales del SAT.
+
 ## 0.2.12 · 7 de diciembre de 2026
 
 ### Nuevo
