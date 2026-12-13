@@ -2,6 +2,12 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.2.15 · 13 de diciembre de 2026
+
+### Correcciones
+- **Importes del tablero:** los totales, el IVA, los saldos por cobrar y por pagar, la gráfica y la lista de pendientes del tablero del cliente se muestran con signo de pesos y separador de miles ($92,368.91), igual que el resto de Affluence.
+- **Icono de la bandeja:** junto al reloj de Windows ya aparece el logo actual de Affluence en lugar del icono provisional.
+
 ## 0.2.14 · 13 de diciembre de 2026
 
 ### Mejoras
