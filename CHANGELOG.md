@@ -2,6 +2,15 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.2.14 · 13 de diciembre de 2026
+
+### Mejoras
+- **Tablero del cliente mucho más rápido:** ahora se calcula directo de la base de datos, sin volver a leer los XML. Con clientes reales abre de 7 a 23 veces más rápido la primera vez después de encender la computadora, y los números son los mismos al centavo. Siempre refleja lo último importado.
+- **Sin "tardó demasiado en responder":** el tablero de un cliente grande ya no se corta por tiempo de espera.
+- **Inicio que se acomoda a la ventana:** en pantallas anchas usa dos columnas y en ventanas angostas Descargas muestra solo lo esencial. Ya no se ve aplastado.
+- **Carga más clara:** mientras el tablero se prepara se muestra su silueta en lugar de una pantalla vacía.
+- **Catálogos del SAT con menos memoria:** al actualizarlos, el libro de Excel del SAT (unos 49 MB) ya no se duplica en memoria mientras se lee. Ayuda en computadoras con poca RAM.
+
 ## 0.2.13 · 12 de diciembre de 2026
 
 ### Nuevo
