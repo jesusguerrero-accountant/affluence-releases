@@ -8,7 +8,7 @@ Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 - **Mi licencia:** una pantalla nueva para activar Affluence con tu cuenta de Google, ver tu plan, los RFC que ocupa y cuándo vence. Desde ahí eliges y pagas tu plan con Mercado Pago, en un solo pago o a meses con intereses.
 - **Plan Gratis para siempre:** eliges un RFC una sola vez y ese RFC conserva todas las funciones sin pagar. Con un plan de pago trabajas más RFC según el plan.
 - **Precio Fundador:** quien pague el plan anual a más tardar el 15 de enero de 2027 conserva cerca de 40 % de descuento mientras siga renovando.
-- **Si dejas de pagar:** tienes 15 días de gracia y después pasas al plan Gratis. Tu RFC elegido sigue completo; en los demás puedes consultar, generar reportes y exportar lo que ya tienes, sin descargar nuevos.
+- **Si dejas de pagar:** tienes 18 días naturales de gracia y después pasas al plan Gratis. Tu RFC elegido sigue completo; en los demás puedes consultar, generar reportes y exportar lo que ya tienes, sin descargar nuevos.
 - **Código de verificación al activar:** el mismo código aparece en Affluence y en la página, para confirmar que activas tu propio equipo.
 
 ### Mejoras
