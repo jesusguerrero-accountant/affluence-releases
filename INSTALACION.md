@@ -9,7 +9,7 @@
 
 ## 1. Descargar
 
-Entra a [affluence-web.pages.dev/desktop](https://affluence-web.pages.dev/desktop) y toca **Descargar para Windows**.
+Entra a [affluence.com.mx/desktop](https://affluence.com.mx/desktop) y toca **Descargar para Windows**.
 El instalador `Affluence-Setup-X.Y.Z.exe` se baja directo. Si el navegador pregunta, elige **Conservar**.
 
 ## 2. El aviso azul de Windows
@@ -24,7 +24,7 @@ Si tu antivirus pregunta, permite la instalación.
 
 ## 3. Instalar
 
-Sigue las pantallas del instalador: acepta los términos de la beta y el aviso de privacidad, y
+Sigue las pantallas del instalador: acepta los Términos de licencia y pago y el Aviso de privacidad, y
 termina. Queda un acceso en el menú Inicio.
 
 ## 4. Primer arranque: crear al administrador

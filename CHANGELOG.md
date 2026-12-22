@@ -2,6 +2,28 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.3.0 · 22 de diciembre de 2026
+
+### Nuevo
+- **Mi licencia:** una pantalla nueva para activar Affluence con tu cuenta de Google, ver tu plan, los RFC que ocupa y cuándo vence. Desde ahí eliges y pagas tu plan con Mercado Pago, en un solo pago o a meses con intereses.
+- **Plan Gratis para siempre:** eliges un RFC una sola vez y ese RFC conserva todas las funciones sin pagar. Con un plan de pago trabajas más RFC según el plan.
+- **Precio Fundador:** quien pague el plan anual a más tardar el 15 de enero de 2027 conserva cerca de 40 % de descuento mientras siga renovando.
+- **Si dejas de pagar:** tienes 15 días de gracia y después pasas al plan Gratis. Tu RFC elegido sigue completo; en los demás puedes consultar, generar reportes y exportar lo que ya tienes, sin descargar nuevos.
+- **Código de verificación al activar:** el mismo código aparece en Affluence y en la página, para confirmar que activas tu propio equipo.
+
+### Mejoras
+- **Revisión de vigencia más rápida:** después de descargar solo se consultan en el SAT los CFDI nuevos y los que no se revisaron en los últimos 7 días.
+- **Textos más claros:** pantallas, errores y guías usan los mismos términos en toda la aplicación.
+- **Ficha del cliente:** los datos largos bajan de renglón en vez de cortarse.
+
+### Correcciones
+- **Ñ en el nombre:** los certificados con Ñ en el nombre del titular se leen bien.
+- **Ventanas sobre la pantalla:** abrir un formulario, como Agregar cliente, ya no angosta la pantalla de atrás en monitores anchos.
+- **Reintentos al descargar:** el aviso respeta el tope de reintentos.
+
+### Términos
+- Esta versión incluye los Términos de licencia y pago y el Aviso de privacidad. Puedes leerlos en affluence.com.mx/terminos y affluence.com.mx/privacidad.
+
 ## 0.2.15 · 13 de diciembre de 2026
 
 ### Correcciones
