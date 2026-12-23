@@ -2,6 +2,51 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.3.1 · 22 de diciembre de 2026
+
+### Nuevo
+- **Tema Negro:** un tema oscuro de negro puro para pantallas OLED. Affluence abre ya con tu tema, sin destello.
+- **Constancia y opinión con la CIEC:** los clientes sin e.firma también pueden descargar su constancia de situación fiscal y su opinión de cumplimiento. Affluence te muestra el captcha del SAT antes de empezar.
+- **CFDI en proceso de cancelación:** aparecen aparte de los vigentes, con su propio filtro.
+- **Cancelaciones nuevas en Inicio:** Inicio avisa cuántos CFDI se cancelaron desde ayer, cuántos son emitidos y cuántos recibidos, con un botón para verlos.
+- **Filtros de descarga:** en Descargas, en Opciones avanzadas, puedes bajar solo los CFDI de un complemento (como Nómina o Pagos), de un RFC emisor o receptor o a cuenta de terceros.
+- **Mes anterior:** un botón junto a las fechas en Descargas, Revisión y Reportes elige el mes pasado completo.
+- **Catálogos del SAT:** en Configuración puedes ver, buscar y exportar a Excel los catálogos que usa Affluence.
+- **Verificar un archivo:** en Reportes > Generados compruebas si un archivo es idéntico al reporte, expediente o PDF que entregaste.
+- **Lista 69-B al día:** un botón en Configuración la actualiza sola, sin esperar a los demás catálogos.
+- **Aviso de poco disco:** eliges en Configuración con cuántos GB libres te avisa Inicio.
+- **Quitar la CIEC de un cliente:** desde Más acciones en su ficha, con confirmación.
+
+### Mejoras
+- **Descargas más rápidas:** mientras Affluence guarda un lote de CFDI ya está bajando el siguiente, y cada cliente baja hasta 8 XML a la vez.
+- **Revisión se actualiza sola:** los hallazgos se recalculan solo en el periodo que cambió, y la pantalla dice cuándo se calcularon.
+- **Excel más rápido:** los reportes se arman y se guardan en menos tiempo y ocupan menos espacio.
+- **Animaciones del sistema:** si apagas las animaciones en Windows, Affluence también las apaga.
+- **Teclado y lectores de pantalla:** filtros, casillas, pestañas y diálogos se usan con el teclado; los diálogos se cierran con Esc.
+- **Confirmaciones:** Affluence pregunta antes de eliminar grupos o detener una descarga.
+- **Sesión del SAT:** al terminar la descarga de cada cliente, Affluence cierra su sesión en el portal del SAT.
+
+### Correcciones
+- **Textos centrados:** los textos de botones, etiquetas y renglones ya no quedan pegados arriba.
+- **Hueco en Inicio:** en ventanas muy altas ya no queda un espacio vacío.
+- **Estructura por revisar:** respeta el periodo que elegiste.
+- **Contraste:** el texto secundario del tema claro se lee mejor.
+- **Intervalo de vigencia:** el botón Guardar ya guarda el intervalo.
+- **Sin clientes:** el selector dice "Sin clientes" cuando todavía no hay ninguno.
+- **SAT saturado:** si el SAT no muestra la página de la e.firma, Affluence reintenta y avisa que el SAT no responde, en lugar de decir que rechazó tu e.firma.
+- **Inicio al abrir:** muestra los números de los clientes que elegiste arriba desde el primer momento.
+- **Aviso de poco disco:** el valor propuesto es un número entero de GB.
+- **Lista 69-B:** Configuración ya no la marca sin descargar cuando está al día, y los catálogos del artículo 69 y Retenciones 2.0 tienen su nombre.
+- **Visor de catálogos:** ya no muestra columnas vacías.
+
+### Seguridad
+- **Eliminar un cliente pide la contraseña de tu cuenta**, con el mismo bloqueo por intentos que exportar una e.firma.
+- **Después de la beta, el plan Gratis también se activa con tu cuenta.** Sin activar puedes consultar, generar reportes y exportar, pero no descargar, importar ni revisar el estatus en el SAT.
+
+### Términos
+- Correo de contacto y soporte: contacto@affluence.com.mx.
+- Términos y Aviso de privacidad versión 2026-12-22: cambio de computadora hasta 3 veces por año en los planes de pago y 2 en el plan Gratis.
+
 ## 0.3.0 · 22 de diciembre de 2026
 
 ### Nuevo
