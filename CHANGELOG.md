@@ -2,6 +2,11 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.3.2 · 23 de diciembre de 2026
+
+### Correcciones
+- **Abre en computadoras con video antiguo:** en algunas computadoras con tarjeta de video antigua o sin su controlador, Affluence se cerraba al abrir sin mostrar nada. Ahora, si la tarjeta de video no alcanza, Affluence abre de todos modos y dibuja la ventana sin ella. Si aun así no pudiera abrir, muestra un aviso con el correo de soporte en lugar de cerrarse en silencio.
+
 ## 0.3.1 · 22 de diciembre de 2026
 
 ### Nuevo
