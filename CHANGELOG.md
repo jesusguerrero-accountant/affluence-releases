@@ -2,6 +2,11 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.3.4 · 24 de diciembre de 2026
+
+### Mejoras
+- Mejoras internas en saldos, vigencia y listas del SAT. Tu forma de trabajar no cambia.
+
 ## 0.3.3 · 24 de diciembre de 2026
 
 ### Nuevo
