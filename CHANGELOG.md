@@ -2,6 +2,23 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.3.3 · 24 de diciembre de 2026
+
+### Nuevo
+- **Avisos por cliente:** en Clientes, una etiqueta te dice cuántos avisos tiene cada cliente, con el color del más importante. Al tocarla ves el detalle: proveedores en la lista 69-B (presuntos o definitivos) y CFDI cancelados desde la última vez que los viste. Cada aviso tiene su acción: ver los CFDI, marcar visto o marcar revisado con una nota. Si un proveedor revisado pasa de presunto a definitivo, el aviso vuelve. La ficha del cliente muestra la misma lista e Inicio el total de avisos sin ver.
+- **La e.firma se comprueba con el SAT al darla de alta:** antes de guardarla, Affluence confirma con el SAT que la e.firma es válida y no está revocada. Si el SAT la rechaza, no se guarda y te dice por qué. Si el SAT no responde, se guarda y se confirma en cuanto haya conexión.
+- **La CIEC se comprueba con el SAT al darla de alta:** escribes el captcha del SAT ahí mismo y la CIEC solo se guarda si el SAT la acepta.
+
+### Mejoras
+- La columna "CFDI del mes" de Clientes deja su lugar a los avisos.
+- Con la e.firma, el aviso del alta explica que la descarga automática es con rutinas, a la hora que elijas, mientras la computadora esté encendida.
+- Inicio sin clientes muestra un solo botón para agregar el primero.
+
+### Correcciones
+- Un solo Tab pasa al siguiente campo en las pantallas de cuenta.
+- El icono de la ventana y de la barra de tareas se ve nítido en Windows.
+- Bienvenida, crear cuenta, inicio de sesión y recuperar cuenta se ven nítidas en cualquier tamaño de ventana.
+
 ## 0.3.2 · 23 de diciembre de 2026
 
 ### Correcciones
