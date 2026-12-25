@@ -2,6 +2,18 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.3.5 · 24 de diciembre de 2026
+
+### Mejoras
+- **Descargas más rápidas cuando el SAT falla:** si el SAT no responde al entrar, Affluence vuelve a intentar cada 5 a 10 segundos y te dice cuánto falta. Antes podía esperar varios minutos.
+- **Un cliente atorado ya no detiene a los demás:** mientras uno espera al SAT, los otros siguen descargando.
+- **Detener es inmediato:** el botón Detener responde al instante, aunque el SAT no haya contestado.
+- **Retenciones listas antes:** Affluence revisa más seguido si el SAT ya las preparó.
+- La constancia, la opinión de cumplimiento y la vigencia también esperan menos cuando el SAT no contesta.
+
+### Correcciones
+- Al detener una descarga, ya no aparece como "Falló".
+
 ## 0.3.4 · 24 de diciembre de 2026
 
 ### Mejoras
