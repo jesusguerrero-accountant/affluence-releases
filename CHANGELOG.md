@@ -2,6 +2,27 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.3.7 · 26 de diciembre de 2026
+
+### Mejoras
+- **Ver en grande:** las gráficas, las tablas recortadas y las rutinas se abren al frente con todo su detalle. En CFDI por mes ves también la tabla mes por mes.
+- **Rutinas a tu medida:** una para todos los clientes, otra para un grupo y otra para uno solo, cada una con su propia configuración.
+- **Rutinas que explican:** si algo falla, la rutina dice por qué y qué hacer.
+- **Reportes con varios clientes:** si uno falla, los demás salen. El aviso dice cuál falló y qué reportes quedaron sin CFDI.
+- **Ayuda nueva:** guías cortas, con los nombres de los botones tal como los ves en el programa.
+- **Revisión más clara:** dos hallazgos sobre CFDI relacionados ahora dicen qué pasa en palabras sencillas.
+
+### Correcciones
+- **Emitidos de un año completo:** al descargar un periodo de casi un año o más, podían faltar todos los CFDI emitidos sin que Affluence avisara. Ya los trae. Si descargaste un periodo así, vuelve a descargarlo para completar tus emitidos.
+- **Rutinas de descarga:** si el SAT dejaba días pendientes, podían no pedirse después. Ahora se vuelven a pedir hasta completarlos.
+- **Dos rutinas el mismo día:** ya corren las dos; antes la segunda no corría y no avisaba.
+- **Rutinas al momento:** la pantalla se actualiza sola cuando una rutina corre.
+- **Clientes:** al seleccionar varios, la lista ya no se mueve.
+- **Rutinas en pausa:** editar una ya no la reanuda.
+- **Respaldo diario:** pausar las rutinas ya no lo detiene.
+- **Descargas:** si algún CFDI se baja y no se puede guardar, ahora te avisa cuántos fueron. Antes la descarga parecía completa.
+- **Historial de descargas:** la cantidad de CFDI ya incluye los que tenías desde antes.
+
 ## 0.3.6 · 26 de diciembre de 2026
 
 ### Mejoras
