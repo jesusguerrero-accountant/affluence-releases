@@ -2,6 +2,35 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.3.6 · 26 de diciembre de 2026
+
+### Mejoras
+- **Ves en qué va cada cliente:** durante la descarga, un símbolo muestra el avance y cambia al terminar, esperar o fallar. Los renglones ya no se apagan mientras trabajan.
+- **Reportes más rápidos:** salen de la información que Affluence ya guardó, sin volver a abrir cada archivo.
+- **Un buscador para todo:** escribe una acción, un cliente o un folio en la barra de arriba y ve directo.
+- **Primeros pasos:** al empezar, Inicio te dice qué sigue hasta sacar tu primer reporte.
+- **Deshacer:** si archivas un cliente o cambias un grupo por error, regrésalo con un clic o con Ctrl+Z.
+- **El avance va contigo:** un aviso muestra cómo va la descarga aunque cambies de pantalla.
+- **Nada se queda escondido:** si un CFDI trae un dato que Affluence no conoce, Revisión te lo dice.
+- **Copia antes de actualizar:** Affluence guarda una copia de tu información antes de cambiarla a una versión nueva, y la retira a los 30 días.
+- **Catálogos del SAT al día:** Carta Porte y Comercio Exterior.
+- **Del aviso a su renglón:** al abrir un aviso, Affluence te lleva al cliente o a la descarga y lo resalta.
+- **Rutinas:** si una no se pudo guardar o leer, ahora te dice por qué.
+- **Botones más claros:** las listas se marcan igual en todas las pantallas, y se quitaron los botones que repetían a otro.
+- **Avisos que no estorban:** ya no tapan los botones de una ventana abierta ni repiten lo que la pantalla ya dice.
+
+### Correcciones
+- **Órdenes que a veces no salían:** al generar un reporte, descargar o respaldar podía aparecer "Affluence no está disponible" sin motivo. Ya no ocurre.
+- **Respaldos grandes:** restaurarlos ya no se corta a los pocos segundos. Eliminar a un cliente con muchos CFDI, tampoco.
+- **Conteo de CFDI en los reportes:** con un archivo por reporte, el aviso contaba el mismo CFDI varias veces. Los reportes estaban bien.
+- **Lista 69-B completa:** el reporte también revisa a los proveedores que solo aparecen en la DIOT.
+- **Contraseñas del equipo:** un gerente ya no puede restablecer la de un auxiliar que tiene más permisos que él.
+- **Respaldos:** el espacio libre se revisa en el disco donde se guarda el respaldo.
+- **Facturas en dólares pagadas en pesos (complemento de pago 1.0, 2023 y anteriores):** ahora usan el tipo de cambio del complemento. Si revisas esos años, vuelve a generar el reporte.
+- **Excel de la DIOT:** cada pago cuenta en el mes en que se pagó, aunque su complemento se haya emitido en otro mes. Si sacaste una DIOT con una versión anterior, vuelve a generarla y compárala.
+- **Complementos de pago que no entraban:** los que traían en blanco el número de operación ahora se importan. Si te faltaba alguno, vuelve a importarlo.
+- **Descripciones muy largas:** una factura con un concepto de más de mil letras ya no se rechaza.
+
 ## 0.3.5 · 24 de diciembre de 2026
 
 ### Mejoras
