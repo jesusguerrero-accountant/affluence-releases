@@ -2,6 +2,11 @@
 
 Lo nuevo de cada versión de Affluence, de la más reciente a la más antigua.
 
+## 0.3.8 · 26 de diciembre de 2026
+
+### Correcciones
+- **Descargas:** si el SAT contesta vacío por error, Affluence ya no lo toma como cero CFDI. Vuelve a preguntar y, si el SAT no responde, te dice qué días faltan.
+
 ## 0.3.7 · 26 de diciembre de 2026
 
 ### Mejoras
