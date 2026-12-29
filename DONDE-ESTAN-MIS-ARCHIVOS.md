@@ -7,7 +7,7 @@ Affluence guarda todo en su **carpeta de datos**, dentro de tu usuario de Window
 ```
 
 (equivale a `C:\Users\<tu usuario>\AppData\Local\Affluence`). Si cambiaste la ubicación en
-Configuración → Almacenamiento → **Cambiar la ubicación**, la carpeta es la que elegiste; la ves
+Configuración → Datos → **Cambiar la ubicación**, la carpeta es la que elegiste; la ves
 escrita en esa misma pantalla.
 
 ## Qué hay en cada carpeta
@@ -22,7 +22,7 @@ escrita en esa misma pantalla.
 | Paquetes del SAT | `descargas` | Uso interno |
 
 Los XML **no están separados por cliente**: todos van por año y mes. Para entregar los de un cliente
-ordenados, usa el **expediente** (Operaciones), que los junta en un ZIP del periodo.
+ordenados, usa **CFDI → Exportar archivos**, que los junta en un ZIP.
 
 ## Atajos desde el Explorador de Windows
 
@@ -38,20 +38,19 @@ presiona Enter:
 
 También sirve **Win + R**, pegar la ruta y Enter.
 
-## Abrirlas desde la aplicación
+## Abrirlas desde Affluence
 
-**Carpeta de datos completa:** Configuración → pestaña **Almacenamiento** → **Abrir la carpeta de
-datos**. Ahí entras a `xml\cfdi`, `pdf`, `reportes` o `expedientes`.
+**Las carpetas:** en **Configuración → Datos** están **Abrir PDF**, **Abrir reportes**, **Abrir
+expedientes** y **Carpeta interna**.
 
-![Abrir la carpeta de datos](guia/abrir-carpeta-de-datos.gif)
+![Abrir las carpetas desde Configuración, Datos](guia/abrir-carpetas.png)
 
-**Un comprobante:** en **CFDI**, abre el detalle del comprobante y usa **Abrir el XML** o **Abrir el
-PDF**.
+**Un CFDI:** ábrelo en **CFDI** y usa **Abrir el XML** o **Abrir el PDF**.
 
 ![Abrir el XML o el PDF desde el detalle](guia/abrir-xml-y-pdf-del-detalle.png)
 
-**Reportes, PDF masivo y expedientes:** al terminar de generarlos aparece el botón **Abrir la
-carpeta**.
+**Para entregar:** en **CFDI → Exportar archivos** eliges una carpeta tuya y sacas los XML, los PDF
+o ambos.
 
 ## Lo que no conviene hacer
 

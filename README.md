@@ -1,15 +1,20 @@
-# Affluence · descargas
+<p><a href="https://affluence.com.mx"><img src="https://affluence.com.mx/icono-192.png" width="72" alt="Affluence"></a></p>
 
-Affluence es una aplicación de escritorio para despachos contables: descarga los CFDI de tus
-clientes desde el SAT con su e.firma, revisa su vigencia, aplica reglas fiscales y genera PDF,
-reportes en Excel y expedientes. Todo se guarda en tu computadora; nada se sube a internet.
+# Affluence Escritorio
 
-**Descarga la versión más reciente:**
-[Releases → Latest](https://github.com/jesusguerrero-accountant/affluence-releases/releases/latest)
-(el archivo `Affluence-Setup-X.Y.Z.exe`).
+**Deja que todo fluya.** Descarga del SAT los CFDI de todos tus clientes, revísalos y entrega los
+reportes en Excel. Tus comprobantes, tus e.firmas y los datos de tus clientes se quedan en tu
+computadora.
 
-Enlace directo al instalador de la versión 0.2.7:
-[Affluence-Setup-0.2.7.exe](https://github.com/jesusguerrero-accountant/affluence-releases/releases/latest/download/Affluence-Setup-0.2.7.exe)
+Gratis para 1 RFC. Planes y precios en [affluence.com.mx/precios](https://affluence.com.mx/precios).
+
+## Descargar la versión más reciente
+
+| Sistema | Instalador |
+|---|---|
+| Windows 10 u 11 | [Affluence-Setup.exe](https://github.com/jesusguerrero-accountant/affluence-releases/releases/latest/download/Affluence-Setup.exe) |
+| Ubuntu y Debian | [affluence_amd64.deb](https://github.com/jesusguerrero-accountant/affluence-releases/releases/latest/download/affluence_amd64.deb) |
+| Fedora | [affluence.x86_64.rpm](https://github.com/jesusguerrero-accountant/affluence-releases/releases/latest/download/affluence.x86_64.rpm) |
 
 ## Guías
 
@@ -31,8 +36,8 @@ Pega esto en la barra de direcciones del Explorador de archivos de Windows y pre
 
 ## Qué trae cada versión
 
-- `Affluence-Setup-X.Y.Z.exe`: el instalador.
-- `Affluence-Setup-X.Y.Z.exe.sha256`: la huella para comprobar la descarga.
+- `Affluence-Setup.exe`, `affluence_amd64.deb` y `affluence.x86_64.rpm`: los instaladores.
+- Archivos `.sha256`: la huella para comprobar la descarga.
 - `actualizacion.json` y `actualizacion.json.sig`: los usa la aplicación para actualizarse sola de
   forma segura. No necesitas descargarlos.
 
@@ -41,4 +46,4 @@ avisa y se actualiza sola, con un respaldo previo.
 
 ## Soporte
 
-affluence.contacto@gmail.com
+contacto@affluence.com.mx

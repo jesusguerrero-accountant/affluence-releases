@@ -2,7 +2,7 @@
 
 Gracias por probar Affluence. Tus comentarios deciden qué se mejora primero.
 
-Escribe a **affluence.contacto@gmail.com** (o por el medio en que te invitaron a la beta).
+Escribe a **contacto@affluence.com.mx**.
 
 ## Si algo falló o se ve raro, incluye
 
@@ -12,7 +12,7 @@ Escribe a **affluence.contacto@gmail.com** (o por el medio en que te invitaron a
 3. **El texto exacto del aviso**, o mejor, una **captura de pantalla** (tecla **Win + Shift + S**,
    seleccionas y pegas en el correo).
 4. **El código de soporte**, si el aviso lo muestra. Lleva directo a la causa; cópialo tal cual.
-5. **La versión** de Affluence: Configuración → Avanzado → Versión.
+5. **La versión** de Affluence: Ayuda → Acerca de Affluence.
 6. **Fecha y hora aproximada** en que pasó.
 
 Con esos datos casi siempre se encuentra la causa sin tener que pedirte más.

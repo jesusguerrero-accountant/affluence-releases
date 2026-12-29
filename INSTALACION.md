@@ -9,13 +9,12 @@
 
 ## 1. Descargar
 
-Entra a [affluence.com.mx/desktop](https://affluence.com.mx/desktop) y toca **Descargar para Windows**.
-El instalador `Affluence-Setup-X.Y.Z.exe` se baja directo. Si el navegador pregunta, elige **Conservar**.
+Entra a [affluence.com.mx/escritorio](https://affluence.com.mx/escritorio) y toca **Descargar para Windows**.
+El instalador se baja directo. Si el navegador pregunta, elige **Conservar**.
 
 ## 2. El aviso azul de Windows
 
-Durante la beta el instalador todavía no lleva firma digital de Microsoft, así que la primera vez
-Windows puede mostrar **"Windows protegió su PC"**. Es normal:
+El instalador todavía no lleva firma digital, así que la primera vez Windows puede mostrar **"Windows protegió su PC"**. Con imágenes, paso a paso: [guía de instalación](https://affluence.com.mx/guias/instalar-affluence-windows).
 
 1. Haz clic en **Más información**.
 2. Haz clic en **Ejecutar de todas formas**.
@@ -27,26 +26,19 @@ Si tu antivirus pregunta, permite la instalación.
 Sigue las pantallas del instalador: acepta los Términos de licencia y pago y el Aviso de privacidad, y
 termina. Queda un acceso en el menú Inicio.
 
-## 4. Primer arranque: crear al administrador
+## 4. Primer arranque
 
 La primera vez que abres Affluence te pide tres cosas:
 
 1. **Esta computadora.** Affluence comprueba solo que es el equipo donde se instaló.
-2. **Administrador.** Tu nombre, un usuario y una contraseña de al menos 10 caracteres.
+2. **Tu cuenta.** Tu nombre, un usuario y una contraseña de al menos 10 caracteres.
 3. **Tu frase de recuperación.** Se muestra **una sola vez**.
 
 > **Anota la frase en papel y guárdala fuera de la computadora.** Es la única forma de recuperar
 > las e.firmas de tus clientes si cambias de equipo. Affluence no la guarda y no la puede mostrar
 > otra vez.
 
-Marca "Ya guardé mi frase en un lugar seguro" y entra.
-
-## Cada vez que abres Affluence
-
-- Te pide usuario y contraseña (la sesión no se recuerda, a propósito).
-- Si la barra de abajo dice "Iniciando el Servicio de Affluence", espera unos segundos: es la parte
-  que trabaja detrás de la ventana.
-- Puedes cerrar la ventana: las descargas en curso siguen.
+Marca **Ya guardé mi frase en un lugar seguro** y elige **Entrar a Affluence**.
 
 ## Actualizaciones
 
